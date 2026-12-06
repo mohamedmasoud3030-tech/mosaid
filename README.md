@@ -48,7 +48,7 @@ In chat: `/tools` lists the exposed surface, writes ask for `/approve <token>` o
 - [Full runtime/framework evaluation](docs/research/2026-07-29-agent-runtime-evaluation.md)
 - [ADR-0001: conditional PicoClaw selection](docs/decisions/ADR-0001-picoclaw-conditional-selection.md)
 - [Proposed architecture](docs/architecture/proposed-architecture.md)
-- [Implementation status by phase](docs/roadmap/IMPLEMENTATION-STATUS.md)
+- [Implementation status by phase](docs/STATUS.md)
 - [Phase 14 phone package](phase14-android-package/README.md)
 - [Phase 14 test plan](phase14-android-package/docs/TEST-PLAN.md)
 - [Phase 14 free-only model policy](phase14-android-package/docs/MODEL-FREE-TIER.md)
